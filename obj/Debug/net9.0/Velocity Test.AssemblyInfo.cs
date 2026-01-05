@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Velocity Test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1a25a1bbefdfb02fb205d27ae914a8d9ab28e33a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Velocity Test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Velocity Test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
